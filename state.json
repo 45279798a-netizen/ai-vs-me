@@ -246,11 +246,16 @@
    "date": "2026-12-29",
    "value": 2000.0,
    "cash": 2000.0
+  },
+  {
+   "date": "2026-12-30",
+   "value": 2000.0,
+   "cash": 2000.0
   }
  ],
  "decisions": [],
  "api_usd": 0.0,
- "last_processed": "2026-12-29",
+ "last_processed": "2026-12-30",
  "halted": false,
  "needs_key": true
 }
